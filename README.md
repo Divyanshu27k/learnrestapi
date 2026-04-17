@@ -74,7 +74,7 @@ The project follows a layered architecture for scalability and maintainability:
 #### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/learning-rest-api.git
+git clone https://github.com/Divyanshu27k/learnrestapi.git
 cd learning-rest-api
 ```
 
